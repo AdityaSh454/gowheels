@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/Logo.tsx","./src/main.tsx","./src/types.ts","./src/ui.tsx","./src/lib/data.ts","./src/lib/format.ts","./src/lib/supabase.ts","./src/pages/Bookings.tsx","./src/pages/Customers.tsx","./src/pages/Dashboard.tsx","./src/pages/Fleet.tsx","./src/pages/Hubs.tsx","./src/pages/Listings.tsx","./src/pages/Login.tsx","./vite.config.ts"],"version":"5.8.3"}
